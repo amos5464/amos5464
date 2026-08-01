@@ -13,7 +13,7 @@
 - 💻 Self-taught developer building toward a career in tech and freelance work
 - 🎬 I run **DevUnleashed** — a YouTube channel for developers, "Unlock Your Potential. Build Without Limits."
 - 🌍 Based in the world, Nigeria — building everything with hope
-- 📫 Reach me: _(amosoyeyei84@gmail.com)_
+- 📫 Reach me: _(amosoyeyemi84@gmail.com)_
 
 ---
 
