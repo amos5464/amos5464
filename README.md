@@ -22,7 +22,7 @@
 | Project                                                   | Description                                                        |
 | --------------------------------------------------------- | ------------------------------------------------------------------ |
 | 💰 [Financial Dashboard](https://betty-estate.vercel.app) | Live financial dashboard deployed on Vercel                        |
-| 🗣️ Yoruba AI Chatbot                                      | Built with the Anthropic Claude API + Vercel serverless backend    |
+| 🗣️ [Yoruba AI Chatbot](https://yoruba-chat.vercel.app/)   | Built with the Google Gemini 3.6 API + Vercel serverless backend    |
 | 😴 Driver Drowsiness Detection                            | Python, OpenCV, Keras, TensorFlow                                  |
 | [🍰 Butter Buds Cake Et Al](https://butter-lovers-359n.vercel.app) | Client bakery website (Abuja) — solved real mobile/Cloudflare bugs |
 | [🎂 Birthday Website](https://sis-blessing.vercel.app/)   | A fun front-end project                                            |
